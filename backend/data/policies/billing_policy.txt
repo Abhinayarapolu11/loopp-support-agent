@@ -1,0 +1,13 @@
+Billing Policy
+
+Subscriptions are billed on a monthly or annual basis, charged on the same date each cycle.
+
+Annual plans are billed upfront and offer a 20% discount compared to monthly billing.
+
+If a payment fails, we retry 3 times over 7 days. If payment still fails, the account is downgraded to the Free plan. No data is deleted during this grace period.
+
+You can update your payment method at any time under Settings > Billing > Payment Methods.
+
+To dispute a charge, contact billing@company.com within 60 days of the charge. Include your invoice number and reason for the dispute.
+
+All prices are in USD. Taxes may apply depending on your location and are shown at checkout.

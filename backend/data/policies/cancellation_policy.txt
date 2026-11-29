@@ -1,0 +1,13 @@
+Cancellation Policy
+
+You can cancel your subscription at any time from your account dashboard under Settings > Billing > Cancel Subscription.
+
+Your access continues until the end of the current billing period. We do not prorate partial months for cancellations.
+
+Upon cancellation, your data is retained for 30 days. After 30 days, all data is permanently deleted and cannot be recovered.
+
+If you change your mind, you can reactivate within the 30-day data retention window and all your data will be restored.
+
+To pause instead of cancel, contact support. Pausing is available for up to 3 months on Pro and Enterprise plans.
+
+Enterprise customers must provide 30 days written notice to cancel per their contract terms.
